@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_layout_greetings",
+  "info": {
+    "displayName": "Greeting"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

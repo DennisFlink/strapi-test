@@ -1,0 +1,16 @@
+services:
+   postgres:
+      container_name: stack-postgres
+      image: postgres:latest
+      restart: always
+      environment:
+         POSTGRES_USER: strapi
+         POSTGRES_PASSWORD: strapi123
+         POSTGRES_DB: strapi_db
+      ports:
+         - '5432:5432'
+      volumes:
+         - postgres-data:/var/lib/postgresql/data
+
+volumes:
+   postgres-data:

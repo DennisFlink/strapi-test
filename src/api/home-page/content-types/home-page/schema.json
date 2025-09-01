@@ -1,0 +1,49 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "home-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "bio": {
+      "type": "blocks"
+    },
+    "socialLink": {
+      "type": "component",
+      "component": "layout.social-link",
+      "repeatable": true
+    },
+    "greeting": {
+      "type": "component",
+      "component": "layout.greeting",
+      "repeatable": false
+    },
+    "skills": {
+      "type": "component",
+      "component": "shared.skills",
+      "repeatable": true
+    }
+  }
+}
